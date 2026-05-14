@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "GROW",
+    "name": "GROWWW",
+    "price": 250
+  },
+  {
+    "symbol": "GOOGLE",
+    "name": "Google India",
+    "price": 300
+  },
+  {
+    "symbol": "Mango",
+    "name": "Microsoft",
+    "price": 350
+  }
+]
